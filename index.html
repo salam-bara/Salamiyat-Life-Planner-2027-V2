@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#7655b5" />
+    <meta
+      name="description"
+      content="Your Life. Your Goals. Your Pace. A private, offline-friendly life planner."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Salamiyat – Life Planner 2027</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="icon" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" id="skip">Skip to content</a>
+    <header id="header"></header>
+    <div class="layout">
+      <nav id="sidebar" aria-label="Navigation"></nav>
+      <main id="main" tabindex="-1">
+        <noscript
+          >Enable JavaScript to use Life Planner. / يرجى تفعيل
+          جافاسكريبت.</noscript
+        >
+        <p id="loading">Loading… / جارٍ التحميل…</p>
+      </main>
+    </div>
+    <nav id="bottom" aria-label="Quick navigation"></nav>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
